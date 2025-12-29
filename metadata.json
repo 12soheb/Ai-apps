@@ -1,0 +1,5 @@
+{
+  "name": "Smart Writing Assistant",
+  "description": "A high-performance Grammarly-style writing assistant powered by Gemini. Features real-time grammar checking, style improvements, tone analysis, and professional document management.",
+  "requestFramePermissions": []
+}
